@@ -11,4 +11,5 @@ Below that are five questions.
 3. How do you prioritize scarcity, and to whom? How do you account for usage fairly and in a way that is followable? 
 4. And how do you guarantee that tax data never leaves your own column, even when the underlying computing power is shared?
 
-<img width="1957" height="510" alt="image" src="https://github.com/user-attachments/assets/f27e1b49-d7e5-4d0a-a803-a712d3bca808" />
+<img width="1278" height="782" alt="image" src="https://github.com/user-attachments/assets/821347b9-7d84-494d-af9b-ecaf376cd2a1" />
+
